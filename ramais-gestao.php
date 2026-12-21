@@ -2,14 +2,14 @@
 /**
  * Plugin Name: Ramais - Gestão Simplificada
  * Description: Gerencie ramais telefônicos no banco de dados do WordPress com importação e exportação CSV. Shortcode: [lista_ramais]
- * Version: 2.2.1
+ * Version: 2.0.0
  * Author: Marco Antonio Vivas
  * Text Domain: ramais-gestao
  */
 
 defined('ABSPATH') || exit;
 
-define('RAMAIS_GESTAO_VERSION', '2.2.1');
+define('RAMAIS_GESTAO_VERSION', '2.0.0');
 define('RAMAIS_GESTAO_PLUGIN_DIR', plugin_dir_path(__FILE__));
 define('RAMAIS_GESTAO_PLUGIN_URL', plugin_dir_url(__FILE__));
 define('RAMAIS_GESTAO_PER_PAGE', 100);
