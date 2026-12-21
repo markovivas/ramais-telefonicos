@@ -36,6 +36,9 @@
         width: 100%;
     }
 }
+.ramais-admin-wrap .ramais-table {
+    width: 100%;
+}
 .ramais-admin-wrap .ramais-table th {
     font-weight: 600;
 }
